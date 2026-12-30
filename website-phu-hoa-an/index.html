@@ -67,6 +67,22 @@
   .ct td{border:1px solid #dde5ea;padding:10px 12px;vertical-align:top}
   .ct td:first-child{width:32%;background:var(--nen);font-weight:600}
   @media(max-width:600px){.bo-anh{grid-template-columns:1fr}.ct{padding:16px}}
+
+  .bang-tet{position:relative;overflow:hidden;background:linear-gradient(135deg,#0a1d34,#16375f);color:#fff;padding:22px 18px}
+  .bang-tet .trong{position:relative;display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:center;text-align:center}
+  .de{width:150px;height:150px;flex:none}
+  .loi b{display:block;color:#ffd96a;font-size:clamp(20px,3.4vw,32px);line-height:1.3}
+  .loi span{display:block;margin-top:6px}
+  .nhun{animation:nhun 2s ease-in-out infinite;transform-origin:120px 200px}
+  .tai1{animation:vay 1.2s ease-in-out infinite;transform-origin:84px 108px}
+  .tai2{animation:vay 1.2s ease-in-out infinite reverse;transform-origin:156px 108px}
+  .mat{animation:chop 3.5s infinite;transform-origin:120px 108px}
+  .hoa{position:absolute;top:-30px;font-size:20px;color:#ffd96a;animation:roi 7s linear infinite;pointer-events:none}
+  @keyframes nhun{50%{transform:translateY(-8px) rotate(3deg)}}
+  @keyframes vay{50%{transform:rotate(12deg)}}
+  @keyframes chop{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.2)}}
+  @keyframes roi{to{transform:translateY(420px) rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.de *,.hoa{animation:none!important}.hoa{display:none}}
 </style>
 </head>
 <body>
@@ -76,6 +92,28 @@
   <div class="logo"><img src="img/logo.png" alt=""> Nhà lắp ghép Phú Hòa An</div>
   <a class="nut" href="#bao-gia">Nhận báo giá</a>
 </div></header>
+<div class="bang-tet"><span class="hoa" style="left:5%;animation-delay:0s" aria-hidden="true">✿</span><span class="hoa" style="left:15%;animation-delay:2.5s" aria-hidden="true">✿</span><span class="hoa" style="left:27%;animation-delay:5s" aria-hidden="true">✿</span><span class="hoa" style="left:72%;animation-delay:1.2s" aria-hidden="true">✿</span><span class="hoa" style="left:84%;animation-delay:3.7s" aria-hidden="true">✿</span><span class="hoa" style="left:94%;animation-delay:6s" aria-hidden="true">✿</span>
+  <div class="trong"><svg class="de" viewBox="0 0 240 240" role="img" aria-label="Dê vui cười chúc Tết">
+  <circle cx="120" cy="124" r="108" fill="#b3261e"/>
+  <g class="nhun">
+    <path d="M88 76C76 34 46 24 26 46c24-10 40 8 50 40zM152 76c12-42 42-52 62-30-24-10-40 8-50 40z" fill="#e9b949"/>
+    <path d="M70 42l-7 12M83 52l-10 9M170 42l7 12M157 52l10 9" stroke="#a9781f" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <g class="tai1"><ellipse cx="60" cy="112" rx="32" ry="14" fill="#fff6e8" transform="rotate(22 60 112)"/><ellipse cx="58" cy="112" rx="19" ry="7" fill="#f3a7a0" transform="rotate(22 58 112)"/></g>
+    <g class="tai2"><ellipse cx="180" cy="112" rx="32" ry="14" fill="#fff6e8" transform="rotate(-22 180 112)"/><ellipse cx="182" cy="112" rx="19" ry="7" fill="#f3a7a0" transform="rotate(-22 182 112)"/></g>
+    <path d="M120 58c38 0 56 28 52 66-3 34-22 78-52 78s-49-44-52-78c-4-38 14-66 52-66z" fill="#fff6e8"/>
+    <path d="M104 62q6-20 16-8 10-12 16 8-16 10-32 0z" fill="#fff"/>
+    <g class="mat" stroke="#3a241c" stroke-width="6" fill="none" stroke-linecap="round"><path d="M87 112q10-12 20 0M133 112q10-12 20 0"/></g>
+    <circle cx="86" cy="132" r="9" fill="#f7b3ab"/><circle cx="154" cy="132" r="9" fill="#f7b3ab"/>
+    <ellipse cx="120" cy="150" rx="31" ry="21" fill="#fbe3cc"/>
+    <circle cx="110" cy="143" r="3.5" fill="#3a241c"/><circle cx="130" cy="143" r="3.5" fill="#3a241c"/>
+    <path d="M100 154q20 30 40 0z" fill="#8c2f26"/><path d="M110 165q10-7 20 0-10 8-20 0z" fill="#f08a83"/>
+    <path d="M103 196q17 8 34 0-3 30-20 44 4-16-4-20-9-7-10-24z" fill="#fff6e8" stroke="#cdb48f" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>
+    <div class="loi"><b>CHÚC MỪNG NĂM MỚI ĐINH MÙI 2027</b><span>Nhà lắp ghép Phú Hòa An kính chúc quý khách an khang, thịnh vượng.</span></div>
+  </div>
+</div>
+
 
 <!-- GIỚI THIỆU: sửa chữ ở đây -->
 <section class="hero"><div class="khung hai">
