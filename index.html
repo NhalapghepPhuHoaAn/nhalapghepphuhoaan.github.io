@@ -105,6 +105,19 @@
   .ds{margin:6px 0 8px;padding-left:18px}
   .anh-chinh.nguyen img{object-position:center}
   .anh-chinh figcaption{font-size:13px;color:#5b6b76;margin-top:4px}
+
+  .loi small{display:block;color:#fff;font-weight:700;font-size:clamp(14px,2vw,19px);letter-spacing:1px}
+  .bang-tet .loi b{font-size:clamp(32px,6vw,62px);font-weight:900;line-height:1.2;margin-top:6px;color:#ffe04d;text-shadow:0 1px 0 #d98a00,0 2px 0 #c67600,0 3px 0 #b06400,0 6px 14px rgba(0,0,0,.55);animation:noi 2.4s ease-in-out infinite}
+  .chu-chay{position:relative;z-index:1;overflow:hidden;white-space:nowrap;margin:18px -18px 0;background:#b3122e;border-block:2px solid #ffd45c}
+  .chu-chay>div{display:flex;width:max-content;animation:chay 22s linear infinite}
+  .chu-chay span{padding:10px 30px;font-weight:800;font-size:clamp(18px,2.4vw,24px);color:#ffe680;text-shadow:0 2px 3px rgba(0,0,0,.45)}
+  .bang-tet .trong,.bang-tet .chu-chay{z-index:1}
+  .lx{position:absolute;top:-40px;width:22px;height:30px;background:#e01b2d;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.35);animation:roi 8s linear infinite;pointer-events:none}
+  .lx::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:#b80f20;border-radius:3px 3px 50% 50%}
+  .lx::after{content:"";position:absolute;left:7px;top:6px;width:8px;height:8px;border-radius:50%;background:#ffd45c}
+  @keyframes noi{50%{transform:translateY(-6px)}}
+  @keyframes chay{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.lx{display:none}.bang-tet .loi b,.chu-chay>div{animation:none}.chu-chay{white-space:normal}.chu-chay>div{width:auto}.chu-chay span+span{display:none}}
 </style>
 </head>
 <body>
@@ -114,7 +127,7 @@
   <div class="logo"><img src="website-phu-hoa-an/img/logo.png" alt=""> Nhà lắp ghép Phú Hòa An</div>
   <a class="nut" href="#bao-gia">Nhận báo giá</a>
 </div></header>
-<div class="bang-tet"><span class="hoa" style="left:5%;animation-delay:0s" aria-hidden="true">✿</span><span class="hoa" style="left:15%;animation-delay:2.5s" aria-hidden="true">✿</span><span class="hoa" style="left:27%;animation-delay:5s" aria-hidden="true">✿</span><span class="hoa" style="left:72%;animation-delay:1.2s" aria-hidden="true">✿</span><span class="hoa" style="left:84%;animation-delay:3.7s" aria-hidden="true">✿</span><span class="hoa" style="left:94%;animation-delay:6s" aria-hidden="true">✿</span>
+<div class="bang-tet"><span class="lx" style="left:2%;animation-delay:-1s;animation-duration:7s" aria-hidden="true"></span><span class="lx" style="left:10%;animation-delay:-4s;animation-duration:9s" aria-hidden="true"></span><span class="lx" style="left:20%;animation-delay:-6s;animation-duration:8s" aria-hidden="true"></span><span class="lx" style="left:32%;animation-delay:-2s;animation-duration:10s" aria-hidden="true"></span><span class="lx" style="left:45%;animation-delay:-5s;animation-duration:9s" aria-hidden="true"></span><span class="lx" style="left:58%;animation-delay:-3s;animation-duration:8s" aria-hidden="true"></span><span class="lx" style="left:68%;animation-delay:-7s;animation-duration:10s" aria-hidden="true"></span><span class="lx" style="left:79%;animation-delay:-1.5s;animation-duration:7s" aria-hidden="true"></span><span class="lx" style="left:89%;animation-delay:-5.5s;animation-duration:9s" aria-hidden="true"></span><span class="lx" style="left:96%;animation-delay:-3.5s;animation-duration:8s" aria-hidden="true"></span><span class="hoa" style="left:5%;animation-delay:0s" aria-hidden="true">✿</span><span class="hoa" style="left:15%;animation-delay:2.5s" aria-hidden="true">✿</span><span class="hoa" style="left:27%;animation-delay:5s" aria-hidden="true">✿</span><span class="hoa" style="left:72%;animation-delay:1.2s" aria-hidden="true">✿</span><span class="hoa" style="left:84%;animation-delay:3.7s" aria-hidden="true">✿</span><span class="hoa" style="left:94%;animation-delay:6s" aria-hidden="true">✿</span>
   <div class="trong"><svg class="de" viewBox="0 0 240 240" role="img" aria-label="Dê vui cười chúc Tết">
   <circle cx="120" cy="124" r="108" fill="#b3261e"/>
   <g class="nhun">
@@ -132,8 +145,9 @@
     <path d="M103 196q17 8 34 0-3 30-20 44 4-16-4-20-9-7-10-24z" fill="#fff6e8" stroke="#cdb48f" stroke-width="3" stroke-linejoin="round"/>
   </g>
 </svg>
-    <div class="loi"><b>CHÚC MỪNG NĂM MỚI ĐINH MÙI 2027</b><span>Nhà lắp ghép Phú Hòa An kính chúc quý khách an khang, thịnh vượng.</span></div>
+    <div class="loi"><small>CHÚC MỪNG NĂM MỚI ĐINH MÙI 2027</small><b>NHÀ LẮP GHÉP<br>PHÚ HÒA AN</b></div>
   </div>
+  <div class="chu-chay"><div><span>✿ Kính chúc Quý khách hàng và Đối tác một năm mới Sức khỏe - Hạnh phúc - Thành công!</span><span aria-hidden="true">✿ Kính chúc Quý khách hàng và Đối tác một năm mới Sức khỏe - Hạnh phúc - Thành công!</span></div></div>
 </div>
 
 
